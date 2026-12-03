@@ -2,6 +2,10 @@
 
 Robô 2WD que segue uma fita preta usando três sensores de linha e mostra num LCD 16x2 o que está fazendo. Foi o trabalho final de Arquitetura de Computadores 2 (FURB), programado em blocos no **Visuino** e simulado num mundo 3D no **Velxio.dev**.
 
+[![Assista ao vídeo do robô](https://img.youtube.com/vi/ZuLgKWGUvrw/hqdefault.jpg)](https://youtu.be/ZuLgKWGUvrw)
+
+*Clique na imagem para assistir ao vídeo.*
+
 📝 **Blog com o passo a passo:** [robo-seguidor-furb.blogspot.com](https://robo-seguidor-furb.blogspot.com/2026/11/robo-seguidor-de-linha-com-visuino.html)
 🎥 **Vídeo:** [youtu.be/ZuLgKWGUvrw](https://youtu.be/ZuLgKWGUvrw)
 🕹️ **Simulação no Velxio:** [projeto com circuito e mundo 3D](https://velxio.dev/vilbertyasmin351/robo-seguidor-de-linha-visuino-lcd-flip-flop/)
